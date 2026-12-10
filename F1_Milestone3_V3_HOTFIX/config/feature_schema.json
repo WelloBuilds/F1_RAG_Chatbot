@@ -1,0 +1,837 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:f1-podium:feature-schema:1.0.0",
+  "title": "F1 Podium Prediction Feature Schema",
+  "description": "The exact 26 pre-race input features expected by the saved Milestone 1 XGBoost podium model. This schema describes form metadata and semantic validation; it does not contain or replace model artifacts or preprocessing.",
+  "schema_version": "1.0.0",
+  "model": {
+    "name": "XGBoost podium classifier",
+    "threshold": 0.81,
+    "feature_count": 26,
+    "target": "podium",
+    "units": "The model score is returned as a podium score/probability by the inference code."
+  },
+  "additionalProperties": false,
+  "type": "object",
+  "required": [
+    "n_entrants",
+    "pit_lane_start",
+    "grid_eff",
+    "quali_pos",
+    "quali_missing",
+    "con_podium_rate_l5",
+    "con_avg_finish_l5",
+    "con_dnf_rate_l5",
+    "con_mech_dnf_rate_l10",
+    "con_n_prior_races",
+    "drv_pts_before",
+    "drv_pos_before",
+    "drv_wins_before",
+    "drv_pts_share_before",
+    "con_pts_before",
+    "con_pos_before",
+    "con_pts_share_before",
+    "is_season_opener",
+    "form_podium_rate_3",
+    "form_podium_rate_5",
+    "form_podium_rate_10",
+    "form_avg_finish_5",
+    "form_classified_rate_5",
+    "form_career_podium_rate",
+    "n_prior_races",
+    "form_is_debut"
+  ],
+  "x-feature-order": [
+    "n_entrants",
+    "pit_lane_start",
+    "grid_eff",
+    "quali_pos",
+    "quali_missing",
+    "con_podium_rate_l5",
+    "con_avg_finish_l5",
+    "con_dnf_rate_l5",
+    "con_mech_dnf_rate_l10",
+    "con_n_prior_races",
+    "drv_pts_before",
+    "drv_pos_before",
+    "drv_wins_before",
+    "drv_pts_share_before",
+    "con_pts_before",
+    "con_pos_before",
+    "con_pts_share_before",
+    "is_season_opener",
+    "form_podium_rate_3",
+    "form_podium_rate_5",
+    "form_podium_rate_10",
+    "form_avg_finish_5",
+    "form_classified_rate_5",
+    "form_career_podium_rate",
+    "n_prior_races",
+    "form_is_debut"
+  ],
+  "properties": {
+    "n_entrants": {
+      "type": "integer",
+      "minimum": 1,
+      "title": "Number of entrants",
+      "description": "Number of distinct drivers entering the target race.",
+      "x-ui": {
+        "group": "Grid",
+        "input_type": "number",
+        "step": 1,
+        "unit": "drivers",
+        "help_text": "Use the number of race entrants. Must be at least 1."
+      },
+      "x-training-default": 22,
+      "x-training-observed-min": 6,
+      "x-training-observed-max": 34,
+      "x-historical-observed-min": 6,
+      "x-historical-observed-max": 34,
+      "maximum": 34,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "pit_lane_start": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "title": "Pit-lane start",
+      "description": "1 if the driver starts from the pit lane; otherwise 0.",
+      "x-ui": {
+        "group": "Grid",
+        "input_type": "select",
+        "options": [
+          {
+            "label": "No",
+            "value": 0
+          },
+          {
+            "label": "Yes",
+            "value": 1
+          }
+        ],
+        "help_text": "Binary flag: 0 = no, 1 = yes."
+      },
+      "x-training-default": 0,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 1,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 1,
+      "maximum": 1,
+      "x-maximum-source": "complete historical M1 modeling table",
+      "minimum": 0,
+      "x-minimum-source": "complete historical M1 modeling table"
+    },
+    "grid_eff": {
+      "type": "integer",
+      "minimum": 1,
+      "title": "Effective grid position",
+      "description": "Starting grid position. A pit-lane start is encoded behind the final entrant (n_entrants + 1).",
+      "x-ui": {
+        "group": "Grid",
+        "input_type": "number",
+        "step": 1,
+        "unit": "position",
+        "help_text": "Must be at least 1. For a pit-lane start, use the effective position behind the field."
+      },
+      "x-training-default": 12,
+      "x-training-observed-min": 1,
+      "x-training-observed-max": 34,
+      "x-historical-observed-min": 1,
+      "x-historical-observed-max": 34,
+      "maximum": 34,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "quali_pos": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "title": "Qualifying position",
+      "description": "Final qualifying position. Null is valid when no qualifying position exists.",
+      "x-ui": {
+        "group": "Qualifying",
+        "input_type": "number",
+        "step": 1,
+        "unit": "position",
+        "allow_null": true,
+        "help_text": "Enter a positive position, or leave empty only when qualifying position is unavailable. Set quali_missing consistently."
+      },
+      "x-training-default": null,
+      "x-training-observed-min": 1.0,
+      "x-training-observed-max": 26.0,
+      "x-historical-observed-min": 1.0,
+      "x-historical-observed-max": 26.0,
+      "maximum": 26.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "quali_missing": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "title": "Qualifying position missing",
+      "description": "1 when quali_pos is null; otherwise 0.",
+      "x-ui": {
+        "group": "Qualifying",
+        "input_type": "select",
+        "options": [
+          {
+            "label": "Available",
+            "value": 0
+          },
+          {
+            "label": "Missing",
+            "value": 1
+          }
+        ],
+        "help_text": "Must agree with quali_pos: 1 means quali_pos is null; 0 means it is provided."
+      },
+      "x-training-default": 1,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 1,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 1,
+      "maximum": 1,
+      "x-maximum-source": "complete historical M1 modeling table",
+      "minimum": 0,
+      "x-minimum-source": "complete historical M1 modeling table"
+    },
+    "con_podium_rate_l5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Constructor podium rate (last 5 races)",
+      "description": "Mean constructor-level podium rate over the previous five constructor races.",
+      "x-ui": {
+        "group": "Constructor form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when no prior constructor races are available."
+      },
+      "x-training-default": 0.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "con_avg_finish_l5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "title": "Constructor average finish (last 5 races)",
+      "description": "Mean constructor finishing position over the previous five constructor races.",
+      "x-ui": {
+        "group": "Constructor form",
+        "input_type": "number",
+        "step": 0.1,
+        "unit": "position",
+        "allow_null": true,
+        "help_text": "Average finishing position; 1 is the best. Null is valid when no prior constructor races are available."
+      },
+      "x-training-default": 11.9,
+      "x-training-observed-min": 1.5,
+      "x-training-observed-max": 26.0,
+      "x-historical-observed-min": 1.5,
+      "x-historical-observed-max": 26.0,
+      "maximum": 26.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "con_dnf_rate_l5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Constructor DNF rate (last 5 races)",
+      "description": "Mean constructor DNF rate over the previous five constructor races.",
+      "x-ui": {
+        "group": "Constructor form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when no prior constructor races are available."
+      },
+      "x-training-default": 0.4,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "con_mech_dnf_rate_l10": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Constructor mechanical DNF rate (last 10 races)",
+      "description": "Mean mechanical DNF rate over the previous ten constructor races.",
+      "x-ui": {
+        "group": "Constructor form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when no prior constructor races are available."
+      },
+      "x-training-default": 0.25,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "con_n_prior_races": {
+      "type": "integer",
+      "minimum": 0,
+      "title": "Constructor prior race count",
+      "description": "Number of constructor races before the target race.",
+      "x-ui": {
+        "group": "Constructor form",
+        "input_type": "number",
+        "step": 1,
+        "unit": "races",
+        "help_text": "Non-negative integer count."
+      },
+      "x-training-default": 93,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 990,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 1097,
+      "maximum": 1097,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "drv_pts_before": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "title": "Driver championship points before race",
+      "description": "Driver championship points from the latest standings row strictly before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 0.5,
+        "unit": "points",
+        "allow_null": true,
+        "help_text": "Non-negative championship points. Null may occur when no earlier standings row exists."
+      },
+      "x-training-default": 2.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 387.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 549.0,
+      "maximum": 549.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "drv_pos_before": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "title": "Driver championship position before race",
+      "description": "Driver's position in the latest standings row strictly before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 1,
+        "unit": "rank",
+        "allow_null": true,
+        "help_text": "Positive championship rank. Null may occur when no earlier standings row exists."
+      },
+      "x-training-default": 12,
+      "x-training-observed-min": 1.0,
+      "x-training-observed-max": 102.0,
+      "x-historical-observed-min": 1.0,
+      "x-historical-observed-max": 102.0,
+      "maximum": 102.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "drv_wins_before": {
+      "type": "integer",
+      "minimum": 0,
+      "title": "Driver wins before race",
+      "description": "Driver's accumulated championship wins in standings before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 1,
+        "unit": "wins",
+        "help_text": "Non-negative integer count."
+      },
+      "x-training-default": 0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 13.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 18.0,
+      "maximum": 18.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "drv_pts_share_before": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Driver points share before race",
+      "description": "Driver points divided by the championship leader's points before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "help_text": "A proportion between 0 and 1."
+      },
+      "x-training-default": 0.046511627906976744,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "con_pts_before": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "title": "Constructor championship points before race",
+      "description": "Constructor championship points from standings before the target race. Not available before constructor standings began.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 0.5,
+        "unit": "points",
+        "allow_null": true,
+        "help_text": "Non-negative championship points; null may be valid for eras without constructor standings."
+      },
+      "x-training-default": 8.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 722.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 822.0,
+      "maximum": 822.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "con_pos_before": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "title": "Constructor championship position before race",
+      "description": "Constructor's position in the latest standings row strictly before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 1,
+        "unit": "rank",
+        "allow_null": true,
+        "help_text": "Positive championship rank. Null may occur when no earlier standings row exists."
+      },
+      "x-training-default": 6,
+      "x-training-observed-min": 1.0,
+      "x-training-observed-max": 20.0,
+      "x-historical-observed-min": 1.0,
+      "x-historical-observed-max": 20.0,
+      "maximum": 20.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "con_pts_share_before": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Constructor points share before race",
+      "description": "Constructor points divided by the championship leader's points before the target race.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1; null may occur when the value is unavailable."
+      },
+      "x-training-default": 0.11397956917610481,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "is_season_opener": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "title": "Season opener",
+      "description": "1 if the target race is the first round of the season; otherwise 0.",
+      "x-ui": {
+        "group": "Standings",
+        "input_type": "select",
+        "options": [
+          {
+            "label": "No",
+            "value": 0
+          },
+          {
+            "label": "Yes",
+            "value": 1
+          }
+        ],
+        "help_text": "Binary flag: 0 = no, 1 = yes."
+      },
+      "x-training-default": 0,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 1,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 1,
+      "maximum": 1,
+      "x-maximum-source": "complete historical M1 modeling table",
+      "minimum": 0,
+      "x-minimum-source": "complete historical M1 modeling table"
+    },
+    "form_podium_rate_3": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Driver podium rate (last 3 races)",
+      "description": "Driver's mean podium indicator over the three previous driver races.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 0.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "form_podium_rate_5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Driver podium rate (last 5 races)",
+      "description": "Driver's mean podium indicator over the five previous driver races.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 0.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "form_podium_rate_10": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Driver podium rate (last 10 races)",
+      "description": "Driver's mean podium indicator over the ten previous driver races.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 0.0,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "form_avg_finish_5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 1,
+      "title": "Driver average finish (last 5 races)",
+      "description": "Driver's mean finishing position over the five previous driver races.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.1,
+        "unit": "position",
+        "allow_null": true,
+        "help_text": "Average finishing position; 1 is the best. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 12.0,
+      "x-training-observed-min": 1.0,
+      "x-training-observed-max": 31.0,
+      "x-historical-observed-min": 1.0,
+      "x-historical-observed-max": 31.0,
+      "maximum": 31.0,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "form_classified_rate_5": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Driver classified finish rate (last 5 races)",
+      "description": "Mean classified-finish indicator over the five previous driver races.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 0.6,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "form_career_podium_rate": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "title": "Career podium rate before race",
+      "description": "Driver's career mean podium indicator using only races before the target race.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 0.01,
+        "unit": "proportion (0\u20131)",
+        "allow_null": true,
+        "help_text": "A proportion between 0 and 1. Null is valid when the driver has no prior races."
+      },
+      "x-training-default": 0.05,
+      "x-training-observed-min": 0.0,
+      "x-training-observed-max": 1.0,
+      "x-historical-observed-min": 0.0,
+      "x-historical-observed-max": 1.0
+    },
+    "n_prior_races": {
+      "type": "integer",
+      "minimum": 0,
+      "title": "Driver prior race count",
+      "description": "Number of driver races before the target race.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "number",
+        "step": 1,
+        "unit": "races",
+        "help_text": "Non-negative integer count. Must be 0 for a debut and greater than 0 otherwise."
+      },
+      "x-training-default": 41,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 321,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 401,
+      "maximum": 401,
+      "x-maximum-source": "complete historical M1 modeling table"
+    },
+    "form_is_debut": {
+      "type": "integer",
+      "enum": [
+        0,
+        1
+      ],
+      "title": "Driver debut flag",
+      "description": "1 if the driver has no prior race; otherwise 0.",
+      "x-ui": {
+        "group": "Driver form",
+        "input_type": "select",
+        "options": [
+          {
+            "label": "No",
+            "value": 0
+          },
+          {
+            "label": "Yes",
+            "value": 1
+          }
+        ],
+        "help_text": "Must agree with n_prior_races: 1 means n_prior_races is 0."
+      },
+      "x-training-default": 0,
+      "x-training-observed-min": 0,
+      "x-training-observed-max": 1,
+      "x-historical-observed-min": 0,
+      "x-historical-observed-max": 1,
+      "maximum": 1,
+      "x-maximum-source": "complete historical M1 modeling table",
+      "minimum": 0,
+      "x-minimum-source": "complete historical M1 modeling table"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "quali_missing": {
+            "const": 1
+          }
+        },
+        "required": [
+          "quali_missing"
+        ]
+      },
+      "then": {
+        "properties": {
+          "quali_pos": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "quali_missing": {
+            "const": 0
+          }
+        },
+        "required": [
+          "quali_missing"
+        ]
+      },
+      "then": {
+        "properties": {
+          "quali_pos": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "form_is_debut": {
+            "const": 1
+          }
+        },
+        "required": [
+          "form_is_debut"
+        ]
+      },
+      "then": {
+        "properties": {
+          "n_prior_races": {
+            "const": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "n_prior_races": {
+            "minimum": 1
+          }
+        }
+      }
+    }
+  ],
+  "x-feature-groups": [
+    {
+      "name": "Grid",
+      "features": [
+        "n_entrants",
+        "pit_lane_start",
+        "grid_eff"
+      ]
+    },
+    {
+      "name": "Qualifying",
+      "features": [
+        "quali_pos",
+        "quali_missing"
+      ]
+    },
+    {
+      "name": "Constructor form",
+      "features": [
+        "con_podium_rate_l5",
+        "con_avg_finish_l5",
+        "con_dnf_rate_l5",
+        "con_mech_dnf_rate_l10",
+        "con_n_prior_races"
+      ]
+    },
+    {
+      "name": "Standings",
+      "features": [
+        "drv_pts_before",
+        "drv_pos_before",
+        "drv_wins_before",
+        "drv_pts_share_before",
+        "con_pts_before",
+        "con_pos_before",
+        "con_pts_share_before",
+        "is_season_opener"
+      ]
+    },
+    {
+      "name": "Driver form",
+      "features": [
+        "form_podium_rate_3",
+        "form_podium_rate_5",
+        "form_podium_rate_10",
+        "form_avg_finish_5",
+        "form_classified_rate_5",
+        "form_career_podium_rate",
+        "n_prior_races",
+        "form_is_debut"
+      ]
+    }
+  ],
+  "x-default-policy": {
+    "automatic_driver_race": "Use values computed by feature_engineering.py; do not replace computed values with UI defaults.",
+    "chat_prefill": "Prefill features supplied by the user. For missing features, the application must use an approved default derived from the Milestone 1 training feature distribution and display it in gray until edited.",
+    "manual_entry": "Require user input for non-nullable features. Nullable fields may be null only where their Milestone 1 semantics allow it.",
+    "warning": "Training-derived defaults and observed bounds are embedded from the exact Milestone 1 leakage-safe modeling table. Do not replace computed historical values with UI defaults and do not silently use 0 as a universal default."
+  },
+  "x-validation-notes": [
+    "The schema preserves the exact 26 model feature names and order.",
+    "Binary flags must be 0 or 1.",
+    "Rate features are proportions in the inclusive range 0 to 1.",
+    "n_entrants and grid_eff must be at least 1.",
+    "Prior-race counts must be non-negative integers.",
+    "quali_missing must agree with quali_pos.",
+    "form_is_debut must agree with n_prior_races.",
+    "Null is allowed only for features whose historical construction can legitimately produce missing values.",
+    "Exact observed upper bounds should be computed from the Milestone 1 modeling/training data before imposing upper limits on unbounded numeric features."
+  ]
+}

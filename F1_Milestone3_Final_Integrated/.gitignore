@@ -1,0 +1,10 @@
+.env
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+results/*.jsonl
+results/*_summary.csv
+results/*_summary.json
+# Keep report-ready markdown/CSV results only when intentionally committed.

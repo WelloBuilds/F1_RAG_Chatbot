@@ -1,0 +1,13 @@
+streamlit>=1.39
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+sentence-transformers>=3.0
+rapidfuzz>=3.9
+neo4j>=5.20
+joblib>=1.4
+xgboost>=3.1,<4
+shap>=0.46,<1
+kagglehub>=0.3
+pytest>=8.0
+matplotlib>=3.8

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "PR01",
+    "driver": "Lewis Hamilton",
+    "race": "British Grand Prix",
+    "year": 2021,
+    "probability": 0.939546525478363,
+    "threshold": 0.8099999999999999,
+    "predicted_class": "PODIUM",
+    "top_local_contributions": [
+      {
+        "feature": "grid_eff",
+        "value": 2.0,
+        "contribution": 1.363481879234314
+      },
+      {
+        "feature": "form_podium_rate_10",
+        "value": 0.7,
+        "contribution": 0.3263484537601471
+      },
+      {
+        "feature": "quali_pos",
+        "value": 1.0,
+        "contribution": 0.2965042293071747
+      },
+      {
+        "feature": "con_podium_rate_l5",
+        "value": 0.4,
+        "contribution": 0.1811389923095703
+      },
+      {
+        "feature": "form_career_podium_rate",
+        "value": 0.6218181818181818,
+        "contribution": 0.15153305232524872
+      }
+    ]
+  },
+  {
+    "id": "PR02",
+    "driver": "Max Verstappen",
+    "race": "Bahrain Grand Prix",
+    "year": 2023,
+    "probability": 0.9468984007835388,
+    "threshold": 0.8099999999999999,
+    "predicted_class": "PODIUM",
+    "top_local_contributions": [
+      {
+        "feature": "grid_eff",
+        "value": 1.0,
+        "contribution": 1.5001728534698486
+      },
+      {
+        "feature": "form_podium_rate_10",
+        "value": 0.8,
+        "contribution": 0.3215995132923126
+      },
+      {
+        "feature": "quali_pos",
+        "value": 1.0,
+        "contribution": 0.28436246514320374
+      },
+      {
+        "feature": "con_podium_rate_l5",
+        "value": 0.7,
+        "contribution": 0.18976908922195435
+      },
+      {
+        "feature": "con_avg_finish_l5",
+        "value": 2.9,
+        "contribution": 0.1792096644639969
+      }
+    ]
+  },
+  {
+    "id": "PR03",
+    "driver": "Lando Norris",
+    "race": "Miami Grand Prix",
+    "year": 2024,
+    "probability": 0.7300408482551575,
+    "threshold": 0.8099999999999999,
+    "predicted_class": "NON-PODIUM",
+    "top_local_contributions": [
+      {
+        "feature": "form_podium_rate_10",
+        "value": 0.4,
+        "contribution": 0.35034123063087463
+      },
+      {
+        "feature": "grid_eff",
+        "value": 5.0,
+        "contribution": 0.34444350004196167
+      },
+      {
+        "feature": "con_podium_rate_l5",
+        "value": 0.2,
+        "contribution": 0.13312746584415436
+      },
+      {
+        "feature": "drv_pts_share_before",
+        "value": 0.5272727272727272,
+        "contribution": 0.06668385118246078
+      },
+      {
+        "feature": "form_podium_rate_3",
+        "value": 0.6666666666666666,
+        "contribution": 0.06092322990298271
+      }
+    ]
+  },
+  {
+    "id": "PR04",
+    "driver": "Charles Leclerc",
+    "race": "Monaco Grand Prix",
+    "year": 2023,
+    "probability": 0.5641252398490906,
+    "threshold": 0.8099999999999999,
+    "predicted_class": "NON-PODIUM",
+    "top_local_contributions": [
+      {
+        "feature": "form_podium_rate_10",
+        "value": 0.4,
+        "contribution": 0.2827663719654083
+      },
+      {
+        "feature": "con_podium_rate_l5",
+        "value": 0.1,
+        "contribution": -0.1865166872739792
+      },
+      {
+        "feature": "quali_pos",
+        "value": 3.0,
+        "contribution": 0.14594992995262146
+      },
+      {
+        "feature": "drv_pos_before",
+        "value": 7.0,
+        "contribution": -0.13388822972774506
+      },
+      {
+        "feature": "form_career_podium_rate",
+        "value": 0.2336448598130841,
+        "contribution": 0.09901218861341476
+      }
+    ]
+  },
+  {
+    "id": "PR05",
+    "driver": "Yuki Tsunoda",
+    "race": "Bahrain Grand Prix",
+    "year": 2023,
+    "probability": 0.047545045614242554,
+    "threshold": 0.8099999999999999,
+    "predicted_class": "NON-PODIUM",
+    "top_local_contributions": [
+      {
+        "feature": "grid_eff",
+        "value": 14.0,
+        "contribution": -1.2467482089996338
+      },
+      {
+        "feature": "form_podium_rate_10",
+        "value": 0.0,
+        "contribution": -0.3825303912162781
+      },
+      {
+        "feature": "quali_pos",
+        "value": 14.0,
+        "contribution": -0.3596673309803009
+      },
+      {
+        "feature": "form_career_podium_rate",
+        "value": 0.0,
+        "contribution": -0.2477046549320221
+      },
+      {
+        "feature": "con_podium_rate_l5",
+        "value": 0.0,
+        "contribution": -0.2464766502380371
+      }
+    ]
+  }
+]

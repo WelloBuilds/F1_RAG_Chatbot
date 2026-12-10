@@ -1,0 +1,4 @@
+model,style,improvement,calls,api_error_rate,correctness_rate,correctness_fraction,faithfulness_rate,refusal_rate,fidelity_pass_rate,fidelity_score,causal_language_rate,latency_mean_s,input_tokens_mean,output_tokens_mean
+groq/gpt-oss-20b,zero_shot,none,41,0.0244,0.3226,0.7424,0.5278,0.0,0.6,0.7556,0.025,0.7106,606.9,369.525
+groq/gpt-oss-120b,zero_shot,none,41,0.0,0.5312,0.8138,0.8378,0.0,0.6,0.8667,0.0,0.9588,603.9024,274.0732
+groq/qwen-27b,zero_shot,none,41,0.0,0.375,0.7849,0.7838,0.25,1.0,1.0,0.0244,0.7988,584.1707,73.9756

@@ -1,0 +1,10 @@
+{
+  "_note": "Verified against Groq's supported/deprecation docs on 2026-12-08. Keys are read from environment variables / .env.",
+  "defaults": {"temperature": 0.0, "max_tokens": 500, "timeout_s": 60},
+  "models": [
+    {"id": "groq/gpt-oss-20b",  "provider": "groq", "model": "openai/gpt-oss-20b",  "label": "GPT-OSS 20B (Groq)",  "family": "GPT-OSS", "size": "20B",  "max_tokens": 1500, "min_interval_s": 2.5},
+    {"id": "groq/gpt-oss-120b", "provider": "groq", "model": "openai/gpt-oss-120b", "label": "GPT-OSS 120B (Groq)", "family": "GPT-OSS", "size": "120B", "max_tokens": 1500, "min_interval_s": 2.5},
+    {"id": "groq/qwen-27b",     "provider": "groq", "model": "qwen/qwen3.8-27b",    "label": "Qwen 3.8 27B (Groq)",  "family": "Qwen",    "size": "27B",  "max_tokens": 1500, "min_interval_s": 2.5},
+    {"id": "ollama/qwen-7b",   "provider": "ollama", "model": "qwen2.5:7b",         "label": "Qwen 2.5 7B (local Ollama, optional)", "family": "Qwen", "size": "7B", "timeout_s": 180}
+  ]
+}

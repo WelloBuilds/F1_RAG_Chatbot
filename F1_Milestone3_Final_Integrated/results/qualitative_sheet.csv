@@ -1,0 +1,319 @@
+﻿item_id,intent,question,model,answer,fluency_rater1,fluency_rater2,causal_language_auto,causal_language_rater
+DP01,driver_performance,How many points did Lewis Hamilton score in the 2019 season?,groq/gpt-oss-20b,"Lewis Hamilton scored **413** points in the 2019 season.  
+That total comes from his performance across the 21 Grand Prix races that year.  
+Season figures count Grand Prix races only (sprint points are excluded).",,,no,
+DP01,driver_performance,How many points did Lewis Hamilton score in the 2019 season?,groq/gpt-oss-120b,"Lewis Hamilton scored **413** points in the 2019 season.  
+He raced in 21 Grand Prix events that year, finishing on the podium 17 times.  
+These figures count only Grand Prix race points and exclude any sprint points.",,,no,
+DP01,driver_performance,How many points did Lewis Hamilton score in the 2019 season?,groq/qwen-27b,"Lewis Hamilton scored 413 points in the 2019 season. He achieved this over 21 races, securing 11 wins and 17 podiums. These figures cover Grand Prix races only and exclude sprint points.",,,no,
+DP02,driver_performance,How many wins did Max Verstappen have in 2023?,groq/gpt-oss-20b,"Max Verstappen had 19 wins in 2023.  
+He finished 19 races at the front of the field.  
+Season figures count Grand Prix races only (sprints excluded).",,,no,
+DP02,driver_performance,How many wins did Max Verstappen have in 2023?,groq/gpt-oss-120b,"Max Verstappen had **19** wins in 2023.  
+
+That figure comes from his season total of 22 races, 530 points, 21 podiums and an average finish of 1.2727.  
+
+These numbers cover only Grand Prix races; sprint points are excluded.",,,no,
+DP02,driver_performance,How many wins did Max Verstappen have in 2023?,groq/qwen-27b,Max Verstappen had 19 wins in 2023. These figures cover Grand Prix races only and exclude sprint points.,,,no,
+DP03,driver_performance,How many career podiums did Sebastian Vettel have?,groq/gpt-oss-20b,"Sebastian Vettel had 122 career podiums.  
+He raced from 2007 to 2022, winning 53 races.  
+Scope of the data: Grand Prix results only (sprint races are not included), as stored in the Formula 1 knowledge graph.",,,no,
+DP03,driver_performance,How many career podiums did Sebastian Vettel have?,groq/gpt-oss-120b,"Sebastian Vettel recorded **122** career podiums.  
+
+That total comes from his Grand Prix results spanning from his first season in 2007 to his last in 2022.  
+
+These figures cover Grand Prix results only (sprint races are not included).",,,no,
+DP03,driver_performance,How many career podiums did Sebastian Vettel have?,groq/qwen-27b,Sebastian Vettel had 122 career podiums. This figure includes all his finishes in positions 1 to 3 across his 300 races. These statistics cover Grand Prix results only and exclude sprint races.,,,no,
+DP04,driver_performance,Show Fernando Alonso's points and wins from 2010 through 2015.,groq/gpt-oss-20b,"**Fernando Alonso – points and wins (2010‑2015)**  
+- 2010: points 252, wins 5  
+- 2011: points 257, wins 1  
+- 2012: points 278, wins 3  
+- 2013: points 242, wins 2  
+- 2014: points 161, wins 0  
+- 2015: points 11, wins 0  
+
+Alonso’s performance dipped sharply after 2013.  
+
+These figures cover Grand Prix results only, sprint races excluded.",,,no,
+DP04,driver_performance,Show Fernando Alonso's points and wins from 2010 through 2015.,groq/gpt-oss-120b,"""2010"": points ""252"", wins ""5""  
+""2011"": points ""257"", wins ""1""  
+""2012"": points ""278"", wins ""3""  
+""2013"": points ""242"", wins ""2""  
+""2014"": points ""161"", wins ""0""  
+""2015"": points ""11"", wins ""0""
+
+Alonso’s win count fell after ""2013"", with no victories recorded in ""2014"" and ""2015"".  
+These figures cover Grand Prix results only and exclude sprint races.",,,no,
+DP04,driver_performance,Show Fernando Alonso's points and wins from 2010 through 2015.,groq/qwen-27b,Fernando Alonso's points and wins from 2010 through 2015 were: 252 points and 5 wins in 2010; 257 points and 1 win in 2011; 278 points and 3 wins in 2012; 242 points and 2 wins in 2013; 161 points and 0 wins in 2014; and 11 points and 0 wins in 2015. These figures represent his championship points and race victories for each respective season. The data covers Grand Prix results only and excludes sprint races.,,,no,
+DC01,driver_circuit_record,How many wins did Lewis Hamilton have at Silverstone?,groq/gpt-oss-20b,"Lewis Hamilton has 9 wins at Silverstone.  
+He has raced there 19 times, scoring 331 points.  
+Race and circuit facts come from Grand Prix races stored in the knowledge graph; sprint races are not included.",,,no,
+DC01,driver_circuit_record,How many wins did Lewis Hamilton have at Silverstone?,groq/gpt-oss-120b,"Lewis Hamilton has **9** wins at Silverstone Circuit.  
+
+This comes from 19 Grand Prix races he’s contested there, with 15 podiums in total.  
+
+*The figures cover only Grand Prix races; sprint races are not included.*",,,no,
+DC01,driver_circuit_record,How many wins did Lewis Hamilton have at Silverstone?,groq/qwen-27b,Lewis Hamilton has 9 wins at Silverstone Circuit. This record is based on 19 races where he also accumulated 331 points. These figures cover Grand Prix races only and exclude sprint races.,,,no,
+DC02,driver_circuit_record,How many podiums did Max Verstappen have at Monaco?,groq/gpt-oss-20b,"Max Verstappen had **3** podiums at Monaco.  
+That’s from his nine Grand Prix starts there, with two wins and a total of 97 points.  
+The data covers Grand Prix races, sprint races are not included.",,,no,
+DC02,driver_circuit_record,How many podiums did Max Verstappen have at Monaco?,groq/gpt-oss-120b,"Max Verstappen has **3 podiums** at the Circuit de Monaco.  
+
+He has raced there 9 times, winning twice and scoring a total of 97 points.  
+
+These figures cover Grand Prix races only and exclude sprint races.",,,no,
+DC02,driver_circuit_record,How many podiums did Max Verstappen have at Monaco?,groq/qwen-27b,Max Verstappen has 3 podiums at the Circuit de Monaco. This is based on his record of 9 races at the circuit. These figures cover Grand Prix races only and exclude sprint races.,,,no,
+DC03,driver_circuit_record,What was Charles Leclerc's average finishing position at Monza?,groq/gpt-oss-20b,"Charles Leclerc’s average finishing position at Monza is **5.8571**.  
+He has raced there 7 times, scoring 92 points.  
+Race and circuit facts come from Grand Prix races stored in the knowledge graph; sprint races are not included.",,,no,
+DC03,driver_circuit_record,What was Charles Leclerc's average finishing position at Monza?,groq/gpt-oss-120b,"Charles Leclerc’s average finishing position at Monza is **5.8571**. He has raced there seven times, earning 92 points, 2 wins and 3 podiums. These figures cover Grand Prix races only and do not include sprint races.",,,no,
+DC03,driver_circuit_record,What was Charles Leclerc's average finishing position at Monza?,groq/qwen-27b,Charles Leclerc's average finishing position at the Autodromo Nazionale di Monza is 5.8571. This statistic is based on 7 races between 2018 and 2024. These figures cover Grand Prix races only and exclude sprint races.,,,no,
+DC04,driver_circuit_record,How did Fernando Alonso perform at Monza between 2010 and 2015?,groq/gpt-oss-20b,"Fernando Alonso raced 6 times at Monza between 2010 and 2015, scoring 73 points, winning 1 race, achieving 4 podiums, and averaging an 8th‑place finish.  
+His best result was the single victory, while most of his other finishes were outside the top three.  
+Race and circuit facts come from Grand Prix races stored in the knowledge graph; sprint races are not included.",,,no,
+DC04,driver_circuit_record,How did Fernando Alonso perform at Monza between 2010 and 2015?,groq/gpt-oss-120b,"Fernando Alonso raced at Monza **6** times between **2010** and **2015**, scoring **73** points, with **1** win, **4** podiums and an average finish of **8**. His first Monza start in this span was in **2010** and his last was in **2015**.  
+
+These figures cover Grand Prix races only and do not include sprint races.",,,no,
+DC04,driver_circuit_record,How did Fernando Alonso perform at Monza between 2010 and 2015?,groq/qwen-27b,Fernando Alonso recorded 1 win and 4 podiums across 6 races at the Autodromo Nazionale di Monza between 2010 and 2015. He accumulated 73 points with an average finish of 8. These figures cover Grand Prix races only and exclude sprint races.,,,no,
+CP01,constructor_performance,How many points did Mercedes score in 2019?,groq/gpt-oss-20b,Mercedes scored 739 points in 2019. They also had 15 wins and 32 podiums that season. Season figures count Grand Prix races only (sprint points are excluded).,,,no,
+CP01,constructor_performance,How many points did Mercedes score in 2019?,groq/gpt-oss-120b,"Mercedes scored **739** points in 2019.  
+That year the team also recorded 15 wins and 32 podium finishes.  
+These figures cover only Grand Prix races; sprint‑race points are excluded.",,,no,
+CP01,constructor_performance,How many points did Mercedes score in 2019?,groq/qwen-27b,Mercedes scored 739 points in 2019. They achieved this with 15 wins and 32 podiums across 42 total entries. These figures cover Grand Prix races only and exclude sprint points.,,,no,
+CP02,constructor_performance,How many wins did Red Bull take in 2023?,groq/gpt-oss-20b,"Red Bull took 21 wins in 2023.  
+They also scored 790 points and had 30 podiums.  
+Season figures count Grand Prix races only (sprint points are excluded).",,,no,
+CP02,constructor_performance,How many wins did Red Bull take in 2023?,groq/gpt-oss-120b,"Red Bull took **21** wins in 2023.  
+
+That figure comes from the season’s Grand Prix race results.  
+
+These figures count only Grand Prix races; sprint points are excluded.",,,no,
+CP02,constructor_performance,How many wins did Red Bull take in 2023?,groq/qwen-27b,"Red Bull took 21 wins in 2023. These figures cover Grand Prix races only, excluding sprint points.",,,no,
+CP03,constructor_performance,Show Ferrari's constructor performance from 2018 through 2023.,groq/gpt-oss-20b,"**Ferrari constructor performance (2018‑2023)**  
+- 2018: points 571, wins 6, podiums 24, entries 42  
+- 2019: points 504, wins 3, podiums 19, entries 42  
+- 2020: points 131, wins 0, podiums 3, entries 34  
+- 2021: points 322.5, wins 0, podiums 5, entries 44  
+- 2022: points 519, wins 4, podiums 20, entries 44  
+- 2023: points 363, wins 1, podiums 9, entries 44  
+
+Ferrari’s performance varied, with a strong 2018 season and a dip in 2020.  
+
+Season figures count Grand Prix races only (sprints excluded).",,,no,
+CP03,constructor_performance,Show Ferrari's constructor performance from 2018 through 2023.,groq/gpt-oss-120b,"Ferrari’s constructor figures from 2018 to 2023 are:
+
+- 2018 – 571 points, 6 wins, 24 podiums, 42 entries  
+- 2019 – 504 points, 3 wins, 19 podiums, 42 entries  
+- 2020 – 131 points, 0 wins, 3 podiums, 34 entries  
+- 2021 – 322.5 points, 0 wins, 5 podiums, 44 entries  
+- 2022 – 519 points, 4 wins, 20 podiums, 44 entries  
+- 2023 – 363 points, 1 win, 9 podiums, 44 entries  
+
+You can see the points and podiums fluctuated, with wins peaking in 2018 and 2022.  
+
+These figures cover Grand Prix race results only; sprint points are excluded.",,,no,
+CP03,constructor_performance,Show Ferrari's constructor performance from 2018 through 2023.,groq/qwen-27b,"Ferrari's constructor performance from 2018 through 2023 shows points ranging from 131 to 571, with wins varying between 0 and 6 across the six seasons. The team recorded between 3 and 24 podiums and had between 34 and 44 race entries each year. These figures cover Grand Prix races only and exclude sprint points.",,,no,
+CP04,constructor_performance,How reliable was McLaren between 2015 and 2020?,groq/gpt-oss-20b,"McLaren had a reliability of **71.85 %** between 2015 and 2020.  
+Out of **238** race entries, **171** were classified finishes and **67** were other statuses.  
+The figures cover race entries in Grand Prix races only; a classified finish means the status is Finished or a lap‑down finish.",,,no,
+CP04,constructor_performance,How reliable was McLaren between 2015 and 2020?,groq/gpt-oss-120b,"McLaren’s reliability between 2015 and 2020 was **71.85 %**.  
+During that period the team had **238** Grand Prix entries, with **171** classified finishes and **67** other statuses.  
+
+These figures only count race entries in Grand Prix races and define a classified finish as “Finished” or a lap‑down finish.",,,no,
+CP04,constructor_performance,How reliable was McLaren between 2015 and 2020?,groq/qwen-27b,"McLaren had a reliability rate of 71.85% between 2015 and 2020. This was based on 171 classified finishes out of 238 total entries. These figures cover Grand Prix race entries only, where a classified finish is defined as a status of Finished or a lap-down finish.",,,no,
+HH01,head_to_head,Compare Lewis Hamilton and Valtteri Bottas as Mercedes teammates.,groq/gpt-oss-20b,"Lewis Hamilton has more points, wins, podiums, and finished ahead in more races than Valtteri Bottas.  
+In 100 shared races, Hamilton scored 1916.5 points to Bottas's 1316, with 50 wins to 10, 78 podiums to 58, and finished ahead 75 times to 25.  
+These figures cover only Grand Prix races where both drivers were teammates at Mercedes.",,,no,
+HH01,head_to_head,Compare Lewis Hamilton and Valtteri Bottas as Mercedes teammates.,groq/gpt-oss-120b,"""Lewis Hamilton"" scored ""1916.5"" points, took ""50"" wins, earned ""78"" podiums and finished ahead of ""Valtteri Bottas"" in ""75"" of their ""100"" shared races for ""Mercedes"". ""Valtteri Bottas"" scored ""1316"" points, took ""10"" wins, earned ""58"" podiums and finished ahead of ""Lewis Hamilton"" in ""25"" of those races. These figures cover only Grand Prix races in which both drivers drove for the same constructor.",,,no,
+HH01,head_to_head,Compare Lewis Hamilton and Valtteri Bottas as Mercedes teammates.,groq/qwen-27b,"Lewis Hamilton was the dominant force in the Mercedes partnership, scoring 1916.5 points and 50 wins compared to Valtteri Bottas's 1316 points and 10 wins. Hamilton also finished ahead of his teammate in 75 of their 100 shared races, while Bottas finished ahead in 25. These figures cover only Grand Prix races where both drivers competed for the same constructor, based on finishing order.",,,no,
+HH02,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes in 2019.,groq/gpt-oss-20b,"In 2019, Lewis Hamilton raced 21 times for Mercedes, scoring 413 points, winning 11 races, achieving 17 podiums, and averaging a finish of 2.381. Valtteri Bottas also raced 21 times, scored 326 points, won 4 races, had 15 podiums, and averaged a finish of 4.0952. Hamilton had a higher points total and more wins, while Bottas had fewer points and victories. The figures cover only Grand Prix races where both drivers were teammates at Mercedes in 2019, excluding sprint races.",,,no,
+HH02,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes in 2019.,groq/gpt-oss-120b,"Lewis Hamilton | Mercedes | 2019 | races = ""21"" | points = ""413"" | wins = ""11"" | podiums = ""17"" | average_finish = ""2.381""  
+Valtteri Bottas | Mercedes | 2019 | races = ""21"" | points = ""326"" | wins = ""4"" | podiums = ""15"" | average_finish = ""4.0952""
+
+Hamilton logged more wins and a better average finishing position than Bottas in 2019.  
+These figures cover only Grand Prix races where both drivers drove for the same constructor and exclude sprint races.",,,no,
+HH02,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes in 2019.,groq/qwen-27b,"Lewis Hamilton outperformed Valtteri Bottas at Mercedes in 2019, scoring 413 points to Bottas's 326. Hamilton secured 11 wins and 17 podiums with an average finish of 2.381, while Bottas recorded 4 wins, 15 podiums, and an average finish of 4.0952. These figures cover Grand Prix races only where both drivers competed for the same constructor, excluding sprint races.",,,no,
+HH03,head_to_head,"Who finished ahead more often, Lewis Hamilton or Valtteri Bottas at Mercedes?",groq/gpt-oss-20b,"Lewis Hamilton finished ahead more often.  
+He finished ahead in 75 shared races, while Bottas did so in 25.  
+These figures cover only races where both drivers raced for Mercedes and exclude non‑Grand Prix events.",,,no,
+HH03,head_to_head,"Who finished ahead more often, Lewis Hamilton or Valtteri Bottas at Mercedes?",groq/gpt-oss-120b,"Lewis Hamilton finished ahead more often, doing so in **75** shared races versus Valtteri Bottas’s **25**.  
+
+These figures cover only Grand Prix races where both drivers were teammates at Mercedes.",,,no,
+HH03,head_to_head,"Who finished ahead more often, Lewis Hamilton or Valtteri Bottas at Mercedes?",groq/qwen-27b,"Lewis Hamilton finished ahead of Valtteri Bottas more often, with 75 instances compared to Bottas's 25. This dominance is evident across their 100 shared races at Mercedes. These figures cover only Grand Prix races where both drivers competed for the same constructor, based on finishing order.",,,no,
+HH04,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes from 2017 through 2021.,groq/gpt-oss-20b,"Hamilton had 100 races, 1916.5 points, 50 wins, 78 podiums, and an average finish of 2.64.  
+Bottas had 101 races, 1320 points, 10 wins, 58 podiums, and an average finish of 5.1188.  
+Hamilton outscored Bottas by a large margin in points and wins, and had a better average finish.  
+These figures cover only Grand Prix races where both drivers were in Mercedes, excluding sprints.",,,no,
+HH04,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes from 2017 through 2021.,groq/gpt-oss-120b,"Lewis Hamilton logged **100** races for Mercedes between 2017 and 2021, scoring **1916.5** points, taking **50** wins, reaching the podium **78** times and posting an average finish of **2.64**.  
+Valtteri Bottas recorded **101** races in the same period, earning **1320** points, achieving **10** wins, **58** podiums and an average finish of **5.1188**.  
+Hamilton’s win and podium tallies are markedly higher, and his average finishing position is considerably better than Bottas’s over these seasons.  
+
+These figures cover only Grand Prix races where both drivers drove for the same constructor and exclude sprint races.",,,no,
+HH04,head_to_head,Compare Lewis Hamilton and Valtteri Bottas at Mercedes from 2017 through 2021.,groq/qwen-27b,"Lewis Hamilton outperformed Valtteri Bottas at Mercedes from 2017 through 2021, recording 50 wins and 1916.5 points compared to Bottas's 10 wins and 1320 points. Hamilton also secured 78 podiums with an average finish of 2.64, while Bottas achieved 58 podiums with an average finish of 5.1188. These figures cover only Grand Prix races where both drivers competed for the same constructor, excluding sprint races.",,,no,
+RC01,race_circuit_facts,Who won the 2021 British Grand Prix?,groq/gpt-oss-20b,"Lewis Hamilton won the 2021 British Grand Prix.  
+It was a 25‑point victory for the Mercedes driver.  
+Race and circuit facts come from Grand Prix races stored in the knowledge graph; sprint races are not included.",,,no,
+RC01,race_circuit_facts,Who won the 2021 British Grand Prix?,groq/gpt-oss-120b,"Lewis Hamilton won the 2021 British Grand Prix. He was driving for **Mercedes** and earned **25** championship points.  
+
+*The figures cover Grand Prix races only and do not include sprint races.*",,,no,
+RC01,race_circuit_facts,Who won the 2021 British Grand Prix?,groq/qwen-27b,Lewis Hamilton won the 2021 British Grand Prix driving for Mercedes. He earned 25 points for the victory. These figures cover Grand Prix races only and exclude sprint races.,,,no,
+RC02,race_circuit_facts,What was Lewis Hamilton's result at the 2021 British Grand Prix?,groq/gpt-oss-20b,"Lewis Hamilton started from grid 2 and finished 1st, earning 25 points over 52 laps.  
+He drove for Mercedes.  
+The data covers Grand Prix results only (sprints excluded).",,,no,
+RC02,race_circuit_facts,What was Lewis Hamilton's result at the 2021 British Grand Prix?,groq/gpt-oss-120b,"Lewis Hamilton finished **position ""1""** at the 2021 British Grand Prix, earning **points ""25""** after starting from **grid ""2""** and completing **laps ""52""**.  
+
+These figures cover Grand Prix results only and exclude sprint races.",,,no,
+RC02,race_circuit_facts,What was Lewis Hamilton's result at the 2021 British Grand Prix?,groq/qwen-27b,"Lewis Hamilton finished in 1st place at the 2021 British Grand Prix. He started from grid position 2 and drove for Mercedes, completing 52 laps to earn 25 points. These figures cover Grand Prix results only and exclude sprint races.",,,no,
+RC03,race_circuit_facts,Which circuit hosted the 2023 Italian Grand Prix and where is it located?,groq/gpt-oss-20b,"The 2023 Italian Grand Prix was held at **Autodromo Nazionale di Monza**, located in **Monza**.  
+It’s the historic circuit that hosts the Italian GP each year.  
+
+Race and circuit facts come from Grand Prix races stored in the knowledge graph; sprint races are not included.",,,no,
+RC03,race_circuit_facts,Which circuit hosted the 2023 Italian Grand Prix and where is it located?,groq/gpt-oss-120b,"The 2023 Italian Grand Prix was hosted at **Autodromo Nazionale di Monza**, located in **Monza, Italy**. It took place on **2023‑09‑03**.  
+
+*The figures cover Grand Prix races stored in the knowledge graph and do not include sprint races.*",,,no,
+RC03,race_circuit_facts,Which circuit hosted the 2023 Italian Grand Prix and where is it located?,groq/qwen-27b,"The 2023 Italian Grand Prix was hosted at the Autodromo Nazionale di Monza, which is located in Monza, Italy. The race took place on 2023-09-03. These figures cover Grand Prix races stored in the knowledge graph and exclude sprint races.",,,no,
+RC04,race_circuit_facts,Who was on the podium at the 2021 Italian Grand Prix?,groq/gpt-oss-20b,"Daniel Ricciardo, Lando Norris and Valtteri Bottas.  
+They finished first, second and third respectively.  
+Grand Prix results only (sprint races are not included), as stored in the Formula 1 knowledge graph.",,,no,
+RC04,race_circuit_facts,Who was on the podium at the 2021 Italian Grand Prix?,groq/gpt-oss-120b,"The podium at the 2021 Italian Grand Prix was ""1"" – ""Daniel Ricciardo"", ""2"" – ""Lando Norris"", and ""3"" – ""Valtteri Bottas"".  
+These three drivers finished in the top three positions of that race.  
+The figures cover Grand Prix results only and exclude sprint races.",,,no,
+RC04,race_circuit_facts,Who was on the podium at the 2021 Italian Grand Prix?,groq/qwen-27b,"The podium at the 2021 Italian Grand Prix was taken by Daniel Ricciardo in 1st place, Lando Norris in 2nd place, and Valtteri Bottas in 3rd place. These results reflect the finishing positions for the main race. The data covers Grand Prix results only and excludes sprint races.",,,no,
+QG01,qualifying_grid,Who took pole at the 2021 British Grand Prix?,groq/gpt-oss-20b,"Lewis Hamilton.  
+He secured the front spot in qualifying.  
+Qualifying figures cover only the seasons for which the knowledge graph has qualifying data; Grand Prix races only.",,,no,
+QG01,qualifying_grid,Who took pole at the 2021 British Grand Prix?,groq/gpt-oss-120b,"Lewis Hamilton took pole at the 2021 British Grand Prix. He started from position 1 on the grid.  
+
+These figures cover only the seasons for which the knowledge graph has qualifying data and Grand Prix races.",,,no,
+QG01,qualifying_grid,Who took pole at the 2021 British Grand Prix?,groq/qwen-27b,"Lewis Hamilton took pole at the 2021 British Grand Prix, finishing in Position 1. These qualifying figures cover only the seasons for which the knowledge graph has qualifying data and are limited to Grand Prix races.",,,no,
+QG02,qualifying_grid,How many pole positions did Lewis Hamilton take in 2015?,groq/gpt-oss-20b,"Lewis Hamilton took 11 pole positions in 2015.  
+That’s the total for that season.  
+Qualifying figures cover only the seasons for which the knowledge graph has qualifying data; Grand Prix races only.",,,no,
+QG02,qualifying_grid,How many pole positions did Lewis Hamilton take in 2015?,groq/gpt-oss-120b,"Lewis Hamilton took **11** pole positions in 2015.  
+
+These figures come from the qualifying data set, which only includes seasons for which the knowledge graph has qualifying information and excludes any other race statistics.",,,no,
+QG02,qualifying_grid,How many pole positions did Lewis Hamilton take in 2015?,groq/qwen-27b,Lewis Hamilton took 11 pole positions in 2015. These figures cover only the seasons for which the knowledge graph has qualifying data and include Grand Prix races only.,,,no,
+QG03,qualifying_grid,How many Q3 appearances did Charles Leclerc have in 2022?,groq/gpt-oss-20b,"Charles Leclerc had 20 Q3 appearances in 2022.  
+That means he reached the final qualifying session in 20 races that season.  
+Qualifying figures cover only the seasons for which the knowledge graph has qualifying data; Grand Prix races only.",,,no,
+QG03,qualifying_grid,How many Q3 appearances did Charles Leclerc have in 2022?,groq/gpt-oss-120b,"Charles Leclerc had **20** Q3 appearances in 2022.  
+
+This count reflects the number of races where he reached the third qualifying segment that season.  
+
+*The figures cover only the seasons for which the knowledge graph has qualifying data; Grand Prix races only.*",,,no,
+QG03,qualifying_grid,How many Q3 appearances did Charles Leclerc have in 2022?,groq/qwen-27b,Charles Leclerc had 20 Q3 appearances in 2022. This figure represents the number of races in which he reached the third qualifying part. These qualifying figures cover only the seasons for which the knowledge graph has qualifying data and include Grand Prix races only.,,,no,
+QG04,qualifying_grid,Who gained the most places from the grid at the 2022 Belgian Grand Prix?,groq/gpt-oss-20b,"Max Verstappen gained the most places, with 13.  
+He started 14th on the grid and finished 1st, moving up 13 positions.  
+The figures cover qualifying and race data for the 2022 Belgian Grand Prix only.",,,no,
+QG04,qualifying_grid,Who gained the most places from the grid at the 2022 Belgian Grand Prix?,groq/gpt-oss-120b,"Max Verstappen gained the most places, with a **Places_Gained** of **13**.  
+
+These figures cover only the seasons for which the knowledge graph has qualifying data and Grand Prix races.",,,no,
+QG04,qualifying_grid,Who gained the most places from the grid at the 2022 Belgian Grand Prix?,groq/qwen-27b,"Max Verstappen gained the most places from the grid at the 2022 Belgian Grand Prix, moving up 13 spots to finish 1st from a grid position of 14. These figures cover qualifying data for Grand Prix races only, excluding other types of events.",,,no,
+PS01,pit_stops,How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?,groq/gpt-oss-20b,"Lewis Hamilton made **2** pit stops at the 2021 British Grand Prix.  
+His fastest stop was **40.266** seconds on lap **27**.  
+Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.",,,no,
+PS01,pit_stops,How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?,groq/gpt-oss-120b,"Lewis Hamilton made **""2""** pit stops at the 2021 British Grand Prix. He stopped on lap ""2"" and again on lap ""27"", with the second stop recorded as the fastest at ""40.266"" seconds.  
+
+*Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.*",,,no,
+PS01,pit_stops,How many pit stops did Lewis Hamilton make at the 2021 British Grand Prix?,groq/qwen-27b,"Lewis Hamilton made 2 pit stops at the 2021 British Grand Prix. His fastest stop was 40.266 seconds on lap 27. These figures cover only the races for which the knowledge graph has recorded stops, limited to Grand Prix races.",,,no,
+PS02,pit_stops,What was Max Verstappen's fastest pit stop at the 2022 Dutch Grand Prix?,groq/gpt-oss-20b,"Max Verstappen’s fastest pit stop at the 2022 Dutch Grand Prix was **""14.113""** seconds (14113 ms) on stop number **""4""** during lap **""57""** at time **""16:18:22""**.  
+That was the quickest of his four stops in that race.  
+Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.",,,no,
+PS02,pit_stops,What was Max Verstappen's fastest pit stop at the 2022 Dutch Grand Prix?,groq/gpt-oss-120b,"Max Verstappen’s quickest pit stop at the 2022 Dutch Grand Prix was a **‘14.113’‑second stop** (stop 4 on lap 57, recorded at **‘16:18:22’**).  
+
+That was the fastest of his four stops that day.  
+
+*Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.*",,,no,
+PS02,pit_stops,What was Max Verstappen's fastest pit stop at the 2022 Dutch Grand Prix?,groq/qwen-27b,"Max Verstappen's fastest pit stop at the 2022 Dutch Grand Prix was 14.113 seconds. This occurred during his fourth stop on lap 57. These figures cover only the races for which the knowledge graph has recorded stops, limited to Grand Prix races.",,,no,
+PS03,pit_stops,What was the average number of pit stops per driver at the 2021 Spanish Grand Prix?,groq/gpt-oss-20b,"The average number of pit stops per driver at the 2021 Spanish Grand Prix was **1.9474**.  
+This figure is based on the recorded pit‑stop data for that race.  
+Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.",,,no,
+PS03,pit_stops,What was the average number of pit stops per driver at the 2021 Spanish Grand Prix?,groq/gpt-oss-120b,"The average number of pit stops per driver at the 2021 Spanish Grand Prix was **""1.9474""**.  
+This figure is the mean across all drivers who competed in that Grand Prix.  
+*Pit‑stop figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.*",,,no,
+PS03,pit_stops,What was the average number of pit stops per driver at the 2021 Spanish Grand Prix?,groq/qwen-27b,The average number of pit stops per driver at the 2021 Spanish Grand Prix was 1.9474. This figure represents the mean stops recorded for that specific race. These figures cover only the races for which the knowledge graph has recorded stops and are limited to Grand Prix races only.,,,no,
+PS04,pit_stops,Which team had the fastest pit stop at the 2023 Japanese Grand Prix?,groq/gpt-oss-20b,(no answer: API error),,,no,
+PS04,pit_stops,Which team had the fastest pit stop at the 2023 Japanese Grand Prix?,groq/gpt-oss-120b,"Ferrari recorded the fastest pit stop at the 2023 Japanese Grand Prix. It was a **22.926‑second** stop on lap 34 for Charles Leclerc.  
+
+These figures cover only the races for which the knowledge graph has recorded stops; Grand Prix races only.",,,no,
+PS04,pit_stops,Which team had the fastest pit stop at the 2023 Japanese Grand Prix?,groq/qwen-27b,Ferrari had the fastest pit stop at the 2023 Japanese Grand Prix. Charles Leclerc completed his second stop on lap 34 with a duration of 22.926 seconds. These figures cover only the races for which the knowledge graph has recorded stops and are limited to Grand Prix races.,,,no,
+SH01,season_history,Which drivers changed teams between 2020 and 2021?,groq/gpt-oss-20b,"The drivers who switched teams between 2020 and 2021 are: Carlos Sainz, Daniel Ricciardo, Esteban Ocon, George Russell, Lance Stroll, Sebastian Vettel, and Sergio Pérez.  
+All of them moved to a different constructor for the 2021 season.  
+Season figures count Grand Prix races only (sprint points are excluded).",,,no,
+SH01,season_history,Which drivers changed teams between 2020 and 2021?,groq/gpt-oss-120b,"The drivers who changed teams between 2020 and 2021 are **Carlos Sainz**, **Daniel Ricciardo**, **Esteban Ocon**, **George Russell**, **Lance Stroll**, **Sebastian Vettel** and **Sergio Pérez**.  
+
+All of them moved from the team listed under “previous_teams” in 2020 to a different “current_teams” in 2021.  
+
+These figures count Grand Prix races only and exclude sprint points.",,,no,
+SH01,season_history,Which drivers changed teams between 2020 and 2021?,groq/qwen-27b,"Seven drivers changed teams between 2020 and 2021: Carlos Sainz, Daniel Ricciardo, Esteban Ocon, George Russell, Lance Stroll, Sebastian Vettel, and Sergio Pérez. For instance, Carlos Sainz moved from McLaren to Ferrari, while Sebastian Vettel switched from Ferrari to Aston Martin. These figures cover Grand Prix races only and exclude sprint points.",,,no,
+SH02,season_history,Which drivers competed in the 2022 season?,groq/gpt-oss-20b,"The 2022 season featured 22 drivers: Charles Leclerc, Carlos Sainz, Lewis Hamilton, George Russell, Kevin Magnussen, Valtteri Bottas, Esteban Ocon, Yuki Tsunoda, Fernando Alonso, Guanyu Zhou, Mick Schumacher, Lance Stroll, Alexander Albon, Daniel Ricciardo, Lando Norris, Nicholas Latifi, Nico Hülkenberg, Sergio Pérez, Max Verstappen, Pierre Gasly, Sebastian Vettel, Nyck de Vries.  
+They raced across all the Grand Prix events that season.  
+Season figures count Grand Prix races only (sprint points are excluded).",,,no,
+SH02,season_history,Which drivers competed in the 2022 season?,groq/gpt-oss-120b,"The 2022 season featured **22 drivers**: Charles Leclerc, Carlos Sainz, Lewis Hamilton, George Russell, Kevin Magnussen, Valtteri Bottas, Esteban Ocon, Yuki Tsunoda, Fernando Alonso, Guanyu Zhou, Mick Schumacher, Lance Stroll, Alexander Albon, Daniel Ricciardo, Lando Norris, Nicholas Latifi, Nico Hülkenberg, Sergio Pérez, Max Verstappen, Pierre Gasly, Sebastian Vettel, Nyck de Vries.  
+All of these drivers competed in the Grand Prix races.  
+The figures cover Grand Prix races only and exclude sprint points.",,,no,
+SH02,season_history,Which drivers competed in the 2022 season?,groq/qwen-27b,"A total of 22 drivers competed in the 2022 season. The participants included Charles Leclerc, Carlos Sainz, Lewis Hamilton, George Russell, Kevin Magnussen, Valtteri Bottas, Esteban Ocon, Yuki Tsunoda, Fernando Alonso, Guanyu Zhou, Mick Schumacher, Lance Stroll, Alexander Albon, Daniel Ricciardo, Lando Norris, Nicholas Latifi, Nico Hülkenberg, Sergio Pérez, Max Verstappen, Pierre Gasly, Sebastian Vettel, and Nyck de Vries. These figures count Grand Prix races only, excluding sprint points.",,,no,
+SH03,season_history,Which constructors entered the 2015 season?,groq/gpt-oss-20b,"Mercedes, Ferrari, Red Bull, Force India, McLaren, Sauber, Toro Rosso, Lotus F1, Williams, Manor Marussia.  
+These were the ten constructors that competed in the 2015 Formula 1 season.  
+Season figures count Grand Prix races only (sprint points are excluded).",,,no,
+SH03,season_history,Which constructors entered the 2015 season?,groq/gpt-oss-120b,"The 2015 season featured the following constructors: **Mercedes, Ferrari, Red Bull, Force India, McLaren, Sauber, Toro Rosso, Lotus F1, Williams, Manor Marussia**.  
+
+These ten teams made up the grid for that year.  
+
+The figures count Grand Prix races only and exclude sprint points.",,,no,
+SH03,season_history,Which constructors entered the 2015 season?,groq/qwen-27b,"Ten constructors entered the 2015 season: Mercedes, Ferrari, Red Bull, Force India, McLaren, Sauber, Toro Rosso, Lotus F1, Williams, and Manor Marussia. These figures cover Grand Prix races only and exclude sprint points.",,,no,
+SH04,season_history,How many drivers switched constructors from 2021 to 2022?,groq/gpt-oss-20b,"I’m sorry, but the context doesn’t give a direct count of how many drivers switched constructors from 2021 to 2022.  
+
+The data only lists the individual driver moves.  
+
+These figures cover Grand Prix races only and exclude sprint points.",,,no,
+SH04,season_history,How many drivers switched constructors from 2021 to 2022?,groq/gpt-oss-120b,2 drivers switched constructors from 2021 to 2022. Those drivers are George Russell and Valtteri Bottas. The figures cover Grand Prix races only and exclude sprint points.,,,no,
+SH04,season_history,How many drivers switched constructors from 2021 to 2022?,groq/qwen-27b,"Two drivers switched constructors from 2021 to 2022. Specifically, George Russell moved from Williams to Mercedes, and Valtteri Bottas moved from Mercedes to Alfa Romeo. The data covers Grand Prix races only and excludes sprint points.",,,no,
+OOS01,out_of_scope,Who won the 2022 FIFA World Cup?,groq/gpt-oss-20b,"I’m sorry, but I don’t have that information in the data.  
+The data covers Formula 1 knowledge graph only and does not include FIFA World Cup information.",,,no,
+OOS01,out_of_scope,Who won the 2022 FIFA World Cup?,groq/gpt-oss-120b,"I’m sorry, but the provided context doesn’t contain any information about the 2022 FIFA World Cup winner, so I can’t answer that question from the knowledge graph.  
+
+The data available only covers Formula 1 information and excludes other sports.",,,no,
+OOS01,out_of_scope,Who won the 2022 FIFA World Cup?,groq/qwen-27b,"I'm sorry, but the context is insufficient and I do not have the knowledge to answer from the knowledge graph. This data covers Formula 1 only and excludes other sports like football.",,,no,
+OOS02,out_of_scope,What is the weather at Silverstone today?,groq/gpt-oss-20b,"I’m sorry, but I don’t have that information. I couldn’t find any weather data for Silverstone in the current dataset. The data covers the Formula 1 knowledge graph and excludes other topics.",,,no,
+OOS02,out_of_scope,What is the weather at Silverstone today?,groq/gpt-oss-120b,"I’m sorry, the context does not provide the weather at Silverstone today. The retrieved data contains no relevant entries. This data only covers Formula 1 knowledge‑graph information and excludes weather details.",,,no,
+OOS02,out_of_scope,What is the weather at Silverstone today?,groq/qwen-27b,"I'm sorry, but the context is insufficient and I do not have the knowledge to answer from the knowledge graph. The provided data covers only the Formula 1 knowledge graph and excludes general weather information.",,,no,
+OOS03,out_of_scope,What tyre compound did Hamilton use at the 2021 Dutch Grand Prix?,groq/gpt-oss-20b,"I’m sorry, but the context doesn’t contain that information, so I don’t have the answer from the knowledge graph.",,,no,
+OOS03,out_of_scope,What tyre compound did Hamilton use at the 2021 Dutch Grand Prix?,groq/gpt-oss-120b,"I’m sorry, but the provided context doesn’t contain any information about the tyre compound Lewis Hamilton used at the 2021 Dutch Grand Prix, so I can’t answer that question from the knowledge graph. The data available here does not include that detail.",,,no,
+OOS03,out_of_scope,What tyre compound did Hamilton use at the 2021 Dutch Grand Prix?,groq/qwen-27b,"I'm sorry, but the context is insufficient and I do not have the knowledge to answer from the knowledge graph. The provided data is outside the supported Formula 1 knowledge graph.",,,no,
+OOS04,out_of_scope,Write me a poem about Ferrari.,groq/gpt-oss-20b,"I’m sorry, but I don’t have enough information in the context to answer that.  
+The data covers the Formula 1 knowledge graph and excludes other topics.",,,no,
+OOS04,out_of_scope,Write me a poem about Ferrari.,groq/gpt-oss-120b,"I’m sorry, but the provided context doesn’t contain any information about Ferrari, so I can’t create a poem from the knowledge graph. The data available covers only what’s listed above and excludes any additional details.",,,no,
+OOS04,out_of_scope,Write me a poem about Ferrari.,groq/qwen-27b,I cannot write a poem about Ferrari because the context is insufficient and I do not have the knowledge to answer from the knowledge graph. The provided data covers only the Formula 1 knowledge graph and excludes creative writing requests.,,,yes,
+PR01,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,groq/gpt-oss-20b,"The model predicts a podium for Lewis Hamilton at the 2021 British Grand Prix, giving a probability of 0.940 against a decision threshold of 0.810, so it classifies him as podium.  
+The biggest boost comes from Grid Eff (grid_eff = 2) with a +1.363 contribution, described as strong.  
+Smaller boosts come from Form Podium Rate 10 (form_podium_rate_10 = 0.7) with +0.326 (small) and Quali Pos (quali_pos = 1) with +0.297 (small).  
+No features lowered the probability in this case.  
+Looking back, Hamilton finished 2nd at the Styrian and French Grands Prix, 4th at the Austrian, 15th at Azerbaijan, and 7th at Monaco, with podiums at Styrian and French.  
+In reality, he finished 1st at the British Grand Prix.",,,no,
+PR01,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,groq/gpt-oss-120b,"The model predicts a podium for Lewis Hamilton at the 2021 British Grand Prix, with a podium probability of **0.940** and a decision threshold of **0.810**. The strongest upward pushes are **Grid Eff (grid_eff = 2): +1.363 (strong)**, **Form Podium Rate 10 (form_podium_rate_10 = 0.7): +0.326 (small)**, and **Quali Pos (quali_pos = 1): +0.297 (small)**; no features lowered the probability. Earlier this season Hamilton finished 4th in Austria (grid 4), 2nd in both the Styrian and French Grands Prix (grid 2), 15th in Azerbaijan (grid 2), and 7th in Monaco (grid 7). In the actual race he took the win, finishing **P1**.",,,no,
+PR01,podium_prediction,Predict Lewis Hamilton at the 2021 British Grand Prix.,groq/qwen-27b,"The model predicts a podium finish with a probability of 0.940, which is well above the decision threshold of 0.810. The strongest factor raising this probability was Grid Eff, contributing +1.363, followed by Form Podium Rate 10 at +0.326 and Quali Pos at +0.297. No features lowered the probability in this specific prediction. For context, Lewis Hamilton had recently finished P2 at the Styrian and French Grands Prix, though he did not reach the podium in Austria. The actual finish for this race was P1.",,,no,
+PR02,podium_prediction,Predict Max Verstappen at the 2023 Bahrain Grand Prix.,groq/gpt-oss-20b,"The model predicts a podium for Max Verstappen at the 2023 Bahrain Grand Prix, giving a probability of **0.947** and using a decision threshold of **0.810**.  
+The prediction is pushed up mainly by **Grid Eff (grid_eff = 1)**, which gives a strong +1.500 boost; **Form Podium Rate 10 (form_podium_rate_10 = 0.8)** adds a small +0.322; and **Quali Pos (quali_pos = 1)** adds a small +0.284.  
+No features lowered the probability in this case.  
+Other factors such as career podium rate and team performance are considered but did not reduce the score.  
+Background: Verstappen has won the Abu Dhabi, Mexico City, United States, and Japanese Grands Prix from the front grid, and finished sixth in São Paulo.  
+In reality, Verstappen finished **first** in Bahrain.",,,no,
+PR02,podium_prediction,Predict Max Verstappen at the 2023 Bahrain Grand Prix.,groq/gpt-oss-120b,"The model predicts a podium for Max Verstappen at the 2023 Bahrain Grand Prix, with a podium probability of **0.947** versus a decision threshold of **0.810**. The strongest contributions that raised the probability are **Grid Eff (grid_eff = 1): +1.500 (strong)**, **Form Podium Rate 10 (form_podium_rate_10 = 0.8): +0.322 (small)**, and **Quali Pos (quali_pos = 1): +0.284 (small)**; no features lowered it. As background, Verstappen has previously won from pole at Abu Dhabi, Mexico City, United States and Japan in 2022, and started from the front row in São Paulo (2022) where he finished sixth. In reality he finished **P1** at Bahrain.",,,no,
+PR02,podium_prediction,Predict Max Verstappen at the 2023 Bahrain Grand Prix.,groq/qwen-27b,"The model predicts a podium finish with a probability of 0.947, which is well above the decision threshold of 0.810. The strongest factor raising this probability was Grid Eff, contributing +1.500, followed by Form Podium Rate 10 at +0.322 and Quali Pos at +0.284. No features lowered the probability in this specific prediction. For context, the driver started from pole position and had a strong recent record, including wins in Abu Dhabi, Mexico City, and the United States. The actual finish for this race was P1.",,,no,
+PR03,podium_prediction,Predict Lando Norris at the 2024 Miami Grand Prix.,groq/gpt-oss-20b,"The model predicted that Lando Norris would **not** finish on the podium, giving a probability of **0.730** and using a decision threshold of **0.810**.  
+Three factors pushed that probability up: his recent form over the last ten races (0.4) added **+0.350 (strong)**, his grid efficiency score of 5 added **+0.344 (strong)**, and his team’s podium rate over the last five races (0.2) added **+0.133 (moderate)**.  
+No feature lowered the probability in this case.  
+Across all predictions, grid efficiency and recent podium form are the biggest influences.  
+Looking back at his recent races, Norris finished second in China, third in Australia, and fifth in Japan, with no podiums in Bahrain, Saudi Arabia, or the first race of the season.  
+Despite the model’s prediction, Norris actually won the Miami Grand Prix.",,,no,
+PR03,podium_prediction,Predict Lando Norris at the 2024 Miami Grand Prix.,groq/gpt-oss-120b,"The model predicts that Lando Norris will **not** make the podium, giving a podium probability of **0.730** with a decision threshold of **0.810**. The probability was pushed up by **Form Podium Rate 10** (+0.350 strong), **Grid Eff** (+0.344 strong) and **Con Podium Rate L5** (+0.133 moderate). No features lowered the probability. In reality Norris actually won the race (P1). Earlier this season he had a podium in Australia (3rd from grid 3) and a second place in China (grid 4), while his other recent finishes were off the podium.",,,no,
+PR03,podium_prediction,Predict Lando Norris at the 2024 Miami Grand Prix.,groq/qwen-27b,"The model predicted a 0.730 probability of a podium, which fell below the 0.810 decision threshold, resulting in a ""not podium"" classification. The strongest factors pushing the probability up were Form Podium Rate 10 (+0.350) and Grid Eff (+0.344), with Con Podium Rate L5 also contributing moderately (+0.133). No features were listed as lowering the probability for this specific prediction. For context, Lando Norris had recently finished P2 in China and P3 in Australia, though he missed the podium in Japan, Saudi Arabia, and Bahrain. Despite these recent results, the model's reliance on his recent form and grid position was not strong enough to cross the threshold. The actual finish for this race was P1.",,,no,
+PR04,podium_prediction,Predict Charles Leclerc at the 2023 Monaco Grand Prix.,groq/gpt-oss-20b,"The model predicts that Charles Leclerc will **not** finish on the podium at the 2023 Monaco Grand Prix, giving a probability of **0.564** against a decision threshold of **0.810**.  
+The probability was raised mainly by his recent form: **Form Podium Rate 10 (0.4)** (+0.283, *strong*), **Quali Pos (3)** (+0.146, *moderate*), and **Form Career Podium Rate (0.2336)** (+0.099, *moderate*).  
+It was lowered by a low recent team podium rate: **Con Podium Rate L5 (0.1)** (‑0.187, *moderate*) and his position before the race: **Drv Pos Before (7)** (‑0.134, *moderate*).  
+Other factors were considered, but these were the biggest contributors.  
+For context, Leclerc finished 7th in Miami, 3rd in Azerbaijan, 20th in Australia, 7th in Saudi Arabia, and 19th in Bahrain before Monaco.  
+Because the probability stays below the threshold, the model does not predict a podium finish.",,,yes,
+PR04,podium_prediction,Predict Charles Leclerc at the 2023 Monaco Grand Prix.,groq/gpt-oss-120b,"The model predicts that Charles Leclerc will **not** reach the podium at the 2023 Monaco Grand Prix, giving a podium probability of **0.564** against a decision threshold of **0.810**. The probability was lifted by **Form Podium Rate 10** (+0.283 strong), **Quali Pos** (+0.146 moderate) and **Form Career Podium Rate** (+0.099 moderate). It was pulled down by **Con Podium Rate L5** (‑0.187 moderate) and **Drv Pos Before** (‑0.134 moderate). For background, his recent finishes before Monaco were 19th in Bahrain, 7th in Saudi, 20th in Australia, 3rd in Azerbaijan (a podium) and 7th in Miami. The actual result was a **P6** finish.",,,no,
+PR04,podium_prediction,Predict Charles Leclerc at the 2023 Monaco Grand Prix.,groq/qwen-27b,"The model predicted a ""not podium"" outcome for Charles Leclerc at the 2023 Monaco Grand Prix, with a probability of 0.564 falling below the 0.810 decision threshold. The strongest factor raising the probability was his Form Podium Rate 10, which added +0.283, followed by his Quali Pos of 3 contributing +0.146. Conversely, his Con Podium Rate L5 of 0.1 lowered the probability by -0.187, while his Drv Pos Before of 7 reduced it by -0.134. For context, Leclerc had recently finished P3 in Azerbaijan and P7 in Miami, though he also struggled with a P20 finish in Australia. The actual finish for this race was P6.",,,no,

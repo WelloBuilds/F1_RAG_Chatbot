@@ -1,0 +1,44 @@
+{
+  "schema_name": "Mock prediction validation schema",
+  "note": "Replace these mock bounds/defaults with final Milestone 1 data-justified values before submission.",
+  "features": [
+    {
+      "name": "grid_eff",
+      "label": "Effective starting grid",
+      "type": "integer",
+      "min": 1,
+      "max": 40,
+      "default": 10,
+      "step": 1,
+      "help": "Mock integration range only."
+    },
+    {
+      "name": "quali_pos",
+      "label": "Qualifying position",
+      "type": "integer",
+      "min": 1,
+      "max": 40,
+      "default": 10,
+      "step": 1,
+      "help": "Mock integration range only."
+    },
+    {
+      "name": "form_podium_rate_5",
+      "label": "Driver podium rate over previous 5 races",
+      "type": "float",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.2,
+      "step": 0.05,
+      "format": "%.2f",
+      "help": "Rate between 0 and 1."
+    },
+    {
+      "name": "quali_missing",
+      "label": "Qualifying information missing",
+      "type": "boolean",
+      "default": false,
+      "help": "True when qualifying information is unavailable."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "source": "Milestone 1 leakage-safe feature table",
+  "default_split": "training rows with year <= 2019",
+  "range_policy": "semantic bounds where defined; otherwise complete historical modeling-table min/max",
+  "training_rows": 22459,
+  "historical_rows": 24586,
+  "features": {
+    "n_entrants": {
+      "default": 22,
+      "training_min": 6,
+      "training_max": 34,
+      "historical_min": 6,
+      "historical_max": 34,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "pit_lane_start": {
+      "default": 0,
+      "training_min": 0,
+      "training_max": 1,
+      "historical_min": 0,
+      "historical_max": 1,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "grid_eff": {
+      "default": 12,
+      "training_min": 1,
+      "training_max": 34,
+      "historical_min": 1,
+      "historical_max": 34,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "quali_pos": {
+      "default": null,
+      "training_min": 1.0,
+      "training_max": 26.0,
+      "historical_min": 1.0,
+      "historical_max": 26.0,
+      "training_non_missing": 8292,
+      "training_missing_rate": 0.630794
+    },
+    "quali_missing": {
+      "default": 1,
+      "training_min": 0,
+      "training_max": 1,
+      "historical_min": 0,
+      "historical_max": 1,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "con_podium_rate_l5": {
+      "default": 0.0,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 22203,
+      "training_missing_rate": 0.011399
+    },
+    "con_avg_finish_l5": {
+      "default": 11.9,
+      "training_min": 1.5,
+      "training_max": 26.0,
+      "historical_min": 1.5,
+      "historical_max": 26.0,
+      "training_non_missing": 22203,
+      "training_missing_rate": 0.011399
+    },
+    "con_dnf_rate_l5": {
+      "default": 0.4,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 22203,
+      "training_missing_rate": 0.011399
+    },
+    "con_mech_dnf_rate_l10": {
+      "default": 0.25,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 22203,
+      "training_missing_rate": 0.011399
+    },
+    "con_n_prior_races": {
+      "default": 93,
+      "training_min": 0,
+      "training_max": 990,
+      "historical_min": 0,
+      "historical_max": 1097,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "drv_pts_before": {
+      "default": 2.0,
+      "training_min": 0.0,
+      "training_max": 387.0,
+      "historical_min": 0.0,
+      "historical_max": 549.0,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "drv_pos_before": {
+      "default": 12,
+      "training_min": 1.0,
+      "training_max": 102.0,
+      "historical_min": 1.0,
+      "historical_max": 102.0,
+      "training_non_missing": 19678,
+      "training_missing_rate": 0.123826
+    },
+    "drv_wins_before": {
+      "default": 0,
+      "training_min": 0.0,
+      "training_max": 13.0,
+      "historical_min": 0.0,
+      "historical_max": 18.0,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "drv_pts_share_before": {
+      "default": 0.046511627906976744,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "con_pts_before": {
+      "default": 8.0,
+      "training_min": 0.0,
+      "training_max": 722.0,
+      "historical_min": 0.0,
+      "historical_max": 822.0,
+      "training_non_missing": 21308,
+      "training_missing_rate": 0.051249
+    },
+    "con_pos_before": {
+      "default": 6,
+      "training_min": 1.0,
+      "training_max": 20.0,
+      "historical_min": 1.0,
+      "historical_max": 20.0,
+      "training_non_missing": 19665,
+      "training_missing_rate": 0.124404
+    },
+    "con_pts_share_before": {
+      "default": 0.11397956917610481,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21308,
+      "training_missing_rate": 0.051249
+    },
+    "is_season_opener": {
+      "default": 0,
+      "training_min": 0,
+      "training_max": 1,
+      "historical_min": 0,
+      "historical_max": 1,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "form_podium_rate_3": {
+      "default": 0.0,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "form_podium_rate_5": {
+      "default": 0.0,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "form_podium_rate_10": {
+      "default": 0.0,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "form_avg_finish_5": {
+      "default": 12.0,
+      "training_min": 1.0,
+      "training_max": 31.0,
+      "historical_min": 1.0,
+      "historical_max": 31.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "form_classified_rate_5": {
+      "default": 0.6,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "form_career_podium_rate": {
+      "default": 0.05,
+      "training_min": 0.0,
+      "training_max": 1.0,
+      "historical_min": 0.0,
+      "historical_max": 1.0,
+      "training_non_missing": 21790,
+      "training_missing_rate": 0.029788
+    },
+    "n_prior_races": {
+      "default": 41,
+      "training_min": 0,
+      "training_max": 321,
+      "historical_min": 0,
+      "historical_max": 401,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    },
+    "form_is_debut": {
+      "default": 0,
+      "training_min": 0,
+      "training_max": 1,
+      "historical_min": 0,
+      "historical_max": 1,
+      "training_non_missing": 22459,
+      "training_missing_rate": 0.0
+    }
+  }
+}
