@@ -1,0 +1,63 @@
+text,intent
+Total wins for Verstappen in 2023?,driver_performance
+Give me Raikkonen's number of career podiums,driver_performance
+How many points did Hamilton finish the 2014 season with?,driver_performance
+Mean finishing position for Russell in 2022,driver_performance
+How many races did Alonso start in his career?,driver_performance
+How many DNFs did Sainz have in 2020?,driver_performance
+Tell me about Leclerc's results at Monaco,driver_circuit_record
+Did Vettel ever win at Interlagos?,driver_circuit_record
+Podium count for Alonso at Hungaroring since 2010,driver_circuit_record
+What's Hamilton's best result at Suzuka?,driver_circuit_record
+Number of victories Senna had in Monaco before 1995,driver_circuit_record
+How often did Norris score points at Baku between 2019 and 2023?,driver_circuit_record
+Ferrari's total points in 2018,constructor_performance
+How often did Haas cars fail to finish in 2022?,constructor_performance
+Were McLaren reliable from 2010 to 2014?,constructor_performance
+Constructor championship points for Alpine in 2021,constructor_performance
+How many wins did Red Bull take in 2013?,constructor_performance
+How many retirements did Williams have between 2016 and 2019?,constructor_performance
+"Between Button and Hamilton at McLaren, who ended races in front more often?",head_to_head
+Verstappen against Ricciardo: who had the better record as teammates?,head_to_head
+Was Massa quicker than Raikkonen when both drove for Ferrari?,head_to_head
+Rosberg vs Hamilton head to head,head_to_head
+"Who beat the other more at Red Bull, Webber or Vettel?",head_to_head
+"Sainz or Norris, who finished higher more often at McLaren?",head_to_head
+Who took the win at the 2008 Singapore Grand Prix?,race_circuit_facts
+List the top three drivers from the 2015 British Grand Prix,race_circuit_facts
+In which city is the Hungaroring?,race_circuit_facts
+How many races has Imola hosted?,race_circuit_facts
+Which circuit hosted the 2022 Emilia Romagna Grand Prix?,race_circuit_facts
+Winner of the 2012 Brazilian Grand Prix?,race_circuit_facts
+Who started on pole at the 2020 Turkish Grand Prix?,qualifying_grid
+Biggest climb from the grid in the 2022 Belgian Grand Prix?,qualifying_grid
+How many Q3 appearances did Gasly have in 2019?,qualifying_grid
+Who made up the most positions after starting from the back at Monza 2020?,qualifying_grid
+How many pole positions did Bottas take between 2016 and 2020?,qualifying_grid
+Which driver qualified on pole at Zandvoort in 2021?,qualifying_grid
+Quickest pit stop of the 2018 Chinese Grand Prix?,pit_stops
+How many times did Hamilton pit during the 2019 Singapore Grand Prix?,pit_stops
+Mean stops per driver at the 2017 Monaco Grand Prix,pit_stops
+Slowest stop at the 2021 Mexico City Grand Prix,pit_stops
+Number of pit stops for Leclerc at the 2022 Austrian Grand Prix,pit_stops
+Which team had the fastest stop at the 2023 Japanese Grand Prix?,pit_stops
+Which drivers moved to another team between 2017 and 2018?,season_history
+Who was top of the standings after the 2019 season?,season_history
+List the drivers who competed in 2022,season_history
+Who became world champion in 2008?,season_history
+How many drivers switched constructors from 2021 to 2022?,season_history
+Which constructors entered the 2015 championship?,season_history
+Predict Leclerc's result at the 2023 Monaco Grand Prix starting from P3,podium_prediction
+Will Hamilton make the podium at Silverstone 2024?,podium_prediction
+What are Alonso's chances of a podium at the 2023 Bahrain Grand Prix?,podium_prediction
+"Podium forecast for Norris, Zandvoort 2024",podium_prediction
+Is Piastri going to finish top three at the 2024 Hungarian Grand Prix?,podium_prediction
+Predict Russell from pole at the 2022 Brazilian Grand Prix,podium_prediction
+Who won the NBA finals this year?,out_of_scope
+What's the weather like at Silverstone today?,out_of_scope
+What tyre compound did Hamilton use at the 2021 Dutch Grand Prix?,out_of_scope
+How much does Verstappen earn per year?,out_of_scope
+What's the capital of France?,out_of_scope
+Write me a poem about Ferrari,out_of_scope
+Who is the best driver of all time?,out_of_scope
+Who is Lando Norris dating?,out_of_scope

@@ -1,0 +1,80 @@
+{
+    "model_name": "XGBoost",
+    "threshold": 0.8099999999999999,
+    "positive_class": "PODIUM",
+    "negative_class": "NON-PODIUM",
+    "features": [
+        "n_entrants",
+        "pit_lane_start",
+        "grid_eff",
+        "quali_pos",
+        "quali_missing",
+        "con_podium_rate_l5",
+        "con_avg_finish_l5",
+        "con_dnf_rate_l5",
+        "con_mech_dnf_rate_l10",
+        "con_n_prior_races",
+        "drv_pts_before",
+        "drv_pos_before",
+        "drv_wins_before",
+        "drv_pts_share_before",
+        "con_pts_before",
+        "con_pos_before",
+        "con_pts_share_before",
+        "is_season_opener",
+        "form_podium_rate_3",
+        "form_podium_rate_5",
+        "form_podium_rate_10",
+        "form_avg_finish_5",
+        "form_classified_rate_5",
+        "form_career_podium_rate",
+        "n_prior_races",
+        "form_is_debut"
+    ],
+    "feature_groups": {
+        "grid": [
+            "n_entrants",
+            "pit_lane_start",
+            "grid_eff"
+        ],
+        "qualifying": [
+            "quali_pos",
+            "quali_missing"
+        ],
+        "constructor_form": [
+            "con_podium_rate_l5",
+            "con_avg_finish_l5",
+            "con_dnf_rate_l5",
+            "con_mech_dnf_rate_l10",
+            "con_n_prior_races"
+        ],
+        "standings": [
+            "drv_pts_before",
+            "drv_pos_before",
+            "drv_wins_before",
+            "drv_pts_share_before",
+            "con_pts_before",
+            "con_pos_before",
+            "con_pts_share_before",
+            "is_season_opener"
+        ],
+        "driver_form": [
+            "form_podium_rate_3",
+            "form_podium_rate_5",
+            "form_podium_rate_10",
+            "form_avg_finish_5",
+            "form_classified_rate_5",
+            "form_career_podium_rate",
+            "n_prior_races",
+            "form_is_debut"
+        ]
+    },
+    "preprocessing": {
+        "imputation": "None",
+        "scaling": "None",
+        "missing_values": "Native XGBoost handling"
+    },
+    "threshold_selection": "F1-optimal threshold selected using pooled out-of-fold predictions from 2016-2019",
+    "xgboost_version": "3.4.1",
+    "shap_units": "log-odds of a podium"
+}

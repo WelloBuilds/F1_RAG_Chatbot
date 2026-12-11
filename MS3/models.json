@@ -1,0 +1,10 @@
+{
+  "_note": "Edit freely. Keys come from .env / environment variables (never write a key here). Model names change: run `python -m evaluation.run_eval ping`, and if a name is rejected it prints the list of models your key can use. Checked against Groq's model page on 9 Dec 2026: llama-3.1-8b-instant and llama-3.3-70b-versatile are now Enterprise-only, so they are not used.",
+  "defaults": {"temperature": 0.0, "max_tokens": 1500, "timeout_s": 90},
+  "models": [
+    {"id": "groq/gpt-oss-20b",  "provider": "groq", "model": "openai/gpt-oss-20b",  "label": "GPT-OSS 20B (Groq)",           "family": "GPT-OSS", "size": "20B",  "min_interval_s": 2.0},
+    {"id": "groq/gpt-oss-120b", "provider": "groq", "model": "openai/gpt-oss-120b", "label": "GPT-OSS 120B (Groq)",          "family": "GPT-OSS", "size": "120B", "min_interval_s": 2.0},
+    {"id": "groq/qwen-27b",     "provider": "groq", "model": "qwen/qwen3.8-27b",    "label": "Qwen 3.8 27B (Groq, preview)", "family": "Qwen",    "size": "27B",  "min_interval_s": 2.0},
+    {"id": "ollama/qwen-7b",    "provider": "ollama", "model": "qwen2.5:7b", "optional": true, "label": "Qwen 2.5 7B (local Ollama, optional)", "family": "Qwen", "size": "7B", "timeout_s": 180}
+  ]
+}

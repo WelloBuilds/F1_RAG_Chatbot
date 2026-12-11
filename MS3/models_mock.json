@@ -1,0 +1,10 @@
+{
+  "_note": "Offline test doubles for dry runs and tests (llm_layer/mock_models.py). Their behaviour is deliberately imperfect. Never report their numbers.",
+  "defaults": {"provider": "mock"},
+  "models": [
+    {"id": "mock/faithful", "model": "faithful"},
+    {"id": "mock/sloppy",   "model": "sloppy"},
+    {"id": "mock/terse",    "model": "terse"},
+    {"id": "mock/bluffer",  "model": "bluffer"}
+  ]
+}

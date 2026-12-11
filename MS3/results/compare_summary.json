@@ -1,0 +1,53 @@
+{
+  "groq/gpt-oss-20b | zero_shot | none": {
+    "model": "groq/gpt-oss-20b",
+    "style": "zero_shot",
+    "improvement": "none",
+    "calls": 48,
+    "api_error_rate": 0.1042,
+    "correctness_rate": 0.2222,
+    "correctness_fraction": 0.6185,
+    "faithfulness_rate": 0.625,
+    "refusal_rate": 0.0,
+    "fidelity_pass_rate": 0.3333,
+    "fidelity_score": 0.7963,
+    "causal_language_rate": 0.0,
+    "latency_mean_s": 1.3403,
+    "input_tokens_mean": 592.186,
+    "output_tokens_mean": 294.2093
+  },
+  "groq/gpt-oss-120b | zero_shot | none": {
+    "model": "groq/gpt-oss-120b",
+    "style": "zero_shot",
+    "improvement": "none",
+    "calls": 48,
+    "api_error_rate": 0.0,
+    "correctness_rate": 0.381,
+    "correctness_fraction": 0.6922,
+    "faithfulness_rate": 0.7778,
+    "refusal_rate": 0.0476,
+    "fidelity_pass_rate": 0.6667,
+    "fidelity_score": 0.8981,
+    "causal_language_rate": 0.0208,
+    "latency_mean_s": 1.1002,
+    "input_tokens_mean": 581.1875,
+    "output_tokens_mean": 255.4375
+  },
+  "groq/qwen-27b | zero_shot | none": {
+    "model": "groq/qwen-27b",
+    "style": "zero_shot",
+    "improvement": "none",
+    "calls": 48,
+    "api_error_rate": 0.0,
+    "correctness_rate": 0.1429,
+    "correctness_fraction": 0.6596,
+    "faithfulness_rate": 0.9259,
+    "refusal_rate": 0.0,
+    "fidelity_pass_rate": 0.0,
+    "fidelity_score": 0.787,
+    "causal_language_rate": 0.0208,
+    "latency_mean_s": 0.8269,
+    "input_tokens_mean": 559.5208,
+    "output_tokens_mean": 71.0
+  }
+}

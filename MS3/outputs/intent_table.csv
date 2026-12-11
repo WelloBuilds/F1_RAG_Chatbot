@@ -1,0 +1,11 @@
+intent,description,required entities,example
+driver_performance,"Season points/wins, career podiums, average finish of one driver",all of driver,How many podiums did Leclerc get in 2022?
+driver_circuit_record,A driver's wins/podiums/results at one circuit,"all of driver, circuit",How many wins did Hamilton have at Silverstone before 2020?
+constructor_performance,"Constructor points, wins, reliability over a period",all of constructor,How reliable was Williams between 2014 and 2021?
+head_to_head,"Two drivers compared (teammates, who finished ahead)","all of driver, driver2","Who finished ahead more often, Norris or Ricciardo at McLaren?"
+race_circuit_facts,"Race winner/podium, races held at a circuit, circuit location"," + any of race, circuit",Who won the 2019 German Grand Prix?
+qualifying_grid,"Pole positions, grid vs finish gains, Q3 appearances"," + any of race, circuit",Which driver gained the most places from the grid at Monza in 2021?
+pit_stops,"Fastest pit stop, stops per driver in a race",all of race,What was the fastest pit stop at the 2023 Qatar Grand Prix?
+season_history,"Champions, drivers per season, team changes between seasons"," + any of year, year_range",Which drivers changed teams between 2020 and 2021?
+podium_prediction,Run the podium model for a driver (goes to the prediction view),all of driver,Predict Norris at the 2024 Miami Grand Prix
+out_of_scope,"Anything the graph cannot answer, or not F1",none,What tyre compound did Hamilton use at the 2021 Dutch Grand Prix?

@@ -1,0 +1,7 @@
+kind,set,n,accuracy,abstain_rate,accuracy_when_answered
+rule,test split,38,1.0,0.0,1.0
+rule,whole set,62,1.0,0.0,1.0
+embed,test split,38,0.868,0.0,0.868
+embed,whole set,62,0.903,0.0,0.903
+hybrid,test split,38,1.0,0.0,1.0
+hybrid,whole set,62,1.0,0.0,1.0

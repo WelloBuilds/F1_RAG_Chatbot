@@ -1,0 +1,3 @@
+URI=neo4j+s://00f26911.databases.neo4j.io
+USERNAME=00f26911
+PASSWORD=HuVqjEneS6rMb8sI91JZMo6VyrTs4icKWCec274PqLQ

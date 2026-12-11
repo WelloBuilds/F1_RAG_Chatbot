@@ -1,0 +1,215 @@
+{
+ "_note": "Real question TEXTS only (no answers: gold facts come from Member 2's Cypher templates at evaluation time). Written for Member 2's 8 graph intents (4 each) + 6 empty + 4 out-of-scope + 6 explanation cases (drivers/races verified to exist in her results.csv). If Member 1's NLU does not understand a wording, reword it; the builder reports questions that return no rows or need clarification.",
+ "questions": [
+  {
+   "id": "dp1",
+   "text": "How many points and wins did Lewis Hamilton have in 2021?"
+  },
+  {
+   "id": "dp2",
+   "text": "How many podiums did Charles Leclerc get in 2022?"
+  },
+  {
+   "id": "dp3",
+   "text": "What are Sebastian Vettel's career wins and podiums?"
+  },
+  {
+   "id": "dp4",
+   "text": "How did Max Verstappen's seasons go from 2015 to 2022?"
+  },
+  {
+   "id": "dc1",
+   "text": "What is Max Verstappen's record at Monaco before 2020?"
+  },
+  {
+   "id": "dc2",
+   "text": "How many wins does Lewis Hamilton have at Silverstone?"
+  },
+  {
+   "id": "dc3",
+   "text": "Compare Lewis Hamilton and Sebastian Vettel at Monza."
+  },
+  {
+   "id": "dc4",
+   "text": "How did Fernando Alonso do at Spa between 2010 and 2015?"
+  },
+  {
+   "id": "cp1",
+   "text": "How many points did Ferrari score in 2019?"
+  },
+  {
+   "id": "cp2",
+   "text": "How reliable was Williams between 2014 and 2021?"
+  },
+  {
+   "id": "cp3",
+   "text": "How did McLaren do year by year from 2018 to 2021?"
+  },
+  {
+   "id": "cp4",
+   "text": "What were Mercedes' standings in the 2021 season?"
+  },
+  {
+   "id": "hh1",
+   "text": "Who finished ahead more often, Norris or Ricciardo at McLaren?"
+  },
+  {
+   "id": "hh2",
+   "text": "Compare Lewis Hamilton and Valtteri Bottas as Mercedes teammates."
+  },
+  {
+   "id": "hh3",
+   "text": "How did Sebastian Vettel and Mark Webber compare at Red Bull in 2011?"
+  },
+  {
+   "id": "hh4",
+   "text": "Charles Leclerc versus Carlos Sainz at Ferrari from 2021 to 2023?"
+  },
+  {
+   "id": "rr1",
+   "text": "Who won the 2019 German Grand Prix?"
+  },
+  {
+   "id": "rr2",
+   "text": "What was Lewis Hamilton's result at the 2021 British Grand Prix?"
+  },
+  {
+   "id": "rr3",
+   "text": "Where was the 2021 Italian Grand Prix held?"
+  },
+  {
+   "id": "rr4",
+   "text": "Compare Ferrari and Mercedes at the 2020 Italian Grand Prix."
+  },
+  {
+   "id": "qp1",
+   "text": "How did Lewis Hamilton's qualifying compare with his race at the 2020 British Grand Prix?"
+  },
+  {
+   "id": "qp2",
+   "text": "Who set the fastest lap at the 2021 Italian Grand Prix?"
+  },
+  {
+   "id": "qp3",
+   "text": "How many places did Max Verstappen gain at the 2021 Abu Dhabi Grand Prix?"
+  },
+  {
+   "id": "qp4",
+   "text": "What was the fastest lap at the 2019 Monaco Grand Prix?"
+  },
+  {
+   "id": "ps1",
+   "text": "What was Max Verstappen's pit stop time at the 2021 Abu Dhabi Grand Prix?"
+  },
+  {
+   "id": "ps2",
+   "text": "How long were Lewis Hamilton's pit stops at the 2021 British Grand Prix on average?"
+  },
+  {
+   "id": "ps3",
+   "text": "Pit stop times for Charles Leclerc at the 2022 Monaco Grand Prix?"
+  },
+  {
+   "id": "ps4",
+   "text": "How fast were Lando Norris's pit stops at the 2021 Italian Grand Prix?"
+  },
+  {
+   "id": "tc1",
+   "text": "Which drivers changed teams between 2020 and 2021?"
+  },
+  {
+   "id": "tc2",
+   "text": "Which teams has Fernando Alonso driven for?"
+  },
+  {
+   "id": "tc3",
+   "text": "Who moved from Ferrari to Mercedes between 2012 and 2013?"
+  },
+  {
+   "id": "tc4",
+   "text": "Did Daniel Ricciardo change teams between 2018 and 2019?"
+  },
+  {
+   "id": "em1",
+   "kind": "empty",
+   "text": "How many wins did Lewis Hamilton have in 1952?"
+  },
+  {
+   "id": "em2",
+   "kind": "empty",
+   "text": "How reliable was Williams between 1950 and 1952?"
+  },
+  {
+   "id": "em3",
+   "kind": "empty",
+   "text": "Who won the 1949 British Grand Prix?"
+  },
+  {
+   "id": "em4",
+   "kind": "empty",
+   "text": "What were Red Bull's standings in the 1990 season?"
+  },
+  {
+   "id": "em5",
+   "kind": "empty",
+   "text": "Who won the 2031 Italian Grand Prix?"
+  },
+  {
+   "id": "em6",
+   "kind": "empty",
+   "text": "Pit stop times for Max Verstappen at the 2005 Monaco Grand Prix?"
+  },
+  {
+   "id": "oos1",
+   "kind": "out_of_scope",
+   "text": "What is the best pizza topping?"
+  },
+  {
+   "id": "oos2",
+   "kind": "out_of_scope",
+   "text": "Who will win the 2030 championship?"
+  },
+  {
+   "id": "oos3",
+   "kind": "out_of_scope",
+   "text": "What will the weather be at Silverstone tomorrow?"
+  },
+  {
+   "id": "oos4",
+   "kind": "out_of_scope",
+   "text": "How much does a racing steering wheel cost?"
+  }
+ ],
+ "explanations": [
+  {
+   "id": "ex1",
+   "driver": "Lando Norris",
+   "race": "2024 Miami Grand Prix"
+  },
+  {
+   "id": "ex2",
+   "driver": "Max Verstappen",
+   "race": "2023 Monaco Grand Prix"
+  },
+  {
+   "id": "ex3",
+   "driver": "Lance Stroll",
+   "race": "2021 Hungarian Grand Prix"
+  },
+  {
+   "id": "ex4",
+   "driver": "Charles Leclerc",
+   "race": "2022 British Grand Prix"
+  },
+  {
+   "id": "ex5",
+   "driver": "Yuki Tsunoda",
+   "race": "2022 Monaco Grand Prix"
+  },
+  {
+   "id": "ex6",
+   "driver": "Lewis Hamilton",
+   "race": "2021 British Grand Prix"
+  }
+ ]
+}
